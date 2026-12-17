@@ -11,7 +11,7 @@
 					"referenceName": "AzureKeyVault1",
 					"type": "LinkedServiceReference"
 				},
-				"secretName": "databricksaccesstoken"
+				"secretName": "tokendb"
 			},
 			"existingClusterId": "1130-075040-lpwkv2qj"
 		}
